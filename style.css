@@ -1,0 +1,18 @@
+table,
+tr,
+th,
+td{
+    border: 1px solid black;
+    border-collapse: collapse;
+    text-align: center;
+    padding: 10px;
+}
+table, tr,th{
+    background-color: rgba(31, 169, 211, 0.822);
+}
+table, tr{
+    background-color: rgba(80, 189, 189, 0.568);
+}
+table,tr:nth-child(even){
+    background-color: rgba(51, 179, 57, 0.582);
+}
